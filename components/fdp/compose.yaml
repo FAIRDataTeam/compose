@@ -1,6 +1,6 @@
 services:
   fdp:
-    image: "fairdata/fairdatapoint:${FDP_VERSION:-1.23.2}"
+    image: "fairdata/fairdatapoint:${FDP_VERSION:-1.23.3}"
     restart: no
     ports:
       # expose on localhost, simulating a "public" url

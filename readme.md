@@ -89,7 +89,7 @@ If desired, specific Docker image versions can be specified using environment va
 For example:
 
 ```bash
-export FDP_VERSION=1.22.0
+export FDP_VERSION=1.23.3
 export FDP_CLIENT_VERSION=1.18.1
 export FDP_UI_VERSION=0.2.0
 export MONGO_VERSION=8.2.6
