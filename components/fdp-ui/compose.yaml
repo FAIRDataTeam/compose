@@ -1,6 +1,6 @@
 services:
   fdp-ui:
-    image: "fairdata/fairdatapoint-ui:${FDP_UI_VERSION:-0.2.1}"
+    image: "fairdata/fairdatapoint-ui:${FDP_UI_VERSION:-0.3.0}"
     restart: no
     ports:
       # the fdp-ui docker.nginx.conf configures nginx in the fdp-ui container to listen on port 8080
